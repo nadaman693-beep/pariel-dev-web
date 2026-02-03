@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Mama Mia</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>🍕 Pizzeria Mama Mia</h1>
+        <p class="slogan">Les meilleures pizzas de la ville</p>
+    </header>
+
+    <main>
+        <section class="menu">
+            <h2>Notre Menu</h2>
+            
+            <div class="filters">
+                <button id="show-all">Voir tout</button>
+                <button id="show-available">Disponibles</button>
+            </div>
+            
+            <div id="menu-container" class="menu-items">
+                <!-- Les pizzas arrivent ici -->
+            </div>
+        </section>
+
+        <section class="commande">
+            <h2>Votre Commande</h2>
+            
+            <div class="selection">
+                <h3>Pizza choisie :</h3>
+                <p id="selected-dish">Aucune sélection</p>
+                
+                <div id="dish-details" class="hidden">
+                    <p>Prix : <span id="dish-price"></span> €</p>
+                    <p>En stock : <span id="dish-stock"></span></p>
+                </div>
+            </div>
+            
+            <button id="order-btn" disabled>Commander</button>
+            
+            <div id="order-message"></div>
+            
+            <div class="stats">
+                <h3>Info</h3>
+                <p>Plats au menu : <span id="total-dishes">16</span></p>
+                <p>Disponibles : <span id="available-dishes">12</span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contact">
+            <p><strong>Pizzeria Mama Mia</strong></p>
+            <p>📍 123 Rue des Pizzas</p>
+            <p>📞 01 23 45 67 89</p>
+        </div>
+        <p class="copyright">© 2025 - Projet étudiant</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
